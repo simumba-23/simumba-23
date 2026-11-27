@@ -8,15 +8,15 @@
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
-I'm a self-taught full-stack developer who builds practical software for real communities — from campus super apps to logistics and waste-management platforms. I work across the stack: **Django REST APIs** on the backend, **React / Next.js** on the web, and **React Native** and **.NET MAUI** on mobile.
+I'm a full-stack engineer who builds, deploys, and runs real systems for clients, from government data platforms to logistics and property management SaaS. I work across the stack: **Django REST APIs** on the backend, **React / Next.js + TypeScript** on the web, **React Native** and **.NET MAUI** on mobile, and **Linux, Nginx & Docker** in production.
 
-- 🔭 Currently building web and mobile products backed by Django REST Framework
-- 🌱 Learning more about AI-powered applications and IoT
-- 🤝 Open to collaborations, freelance work, and full-time roles
-- ✍️ I write about tech and innovation
-
+- 🏆 Built **CADIS** for COASCO, which won the Ministry of Agriculture's Award for Excellence (FY 2025/26)
+- 🔭 Founder of **20xCloud**, running [E-Rent](https://e-rent.co.tz), [TwentyxSMS](https://sms.20xcloud.com) and [20xMail](https://mail.20xcloud.com) on self-managed servers
+- 🌱 Currently learning **Kubernetes, AWS and LLM engineering** (RAG, agents, evals)
+- 🤝 Open to **Forward Deployed / customer-facing engineering** roles, freelance work and collaborations
+- 📫 Reach me: simumbaemansi20@gmail.com · [twentyxtech.co.tz](https://twentyxtech.co.tz)
 ---
 
 ### 🛠️ Tech Stack
