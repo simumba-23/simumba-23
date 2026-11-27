@@ -52,16 +52,22 @@ I'm a full-stack engineer who builds, deploys, and runs real systems for clients
 
 ---
 
-### 🌟 Featured Projects
+## 🌟 Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **Tools & Skills Sharing Platform** | Mobile app connecting people to share tools, equipment, and skills within their community | React Native · Django REST |
-| **University Super App** | Student accommodation, food ordering, and campus marketplace in one app | React Native · Django REST |
-| **Waste Notification Management** | Web system for reporting and tracking waste collection | Django |
-| **Poultry, Concrete & Truck Logistics** | Logistics management with inventory and delivery scheduling | React Native · Django |
-| **Contribution & Pledge App** | Web and mobile app for managing contributions and pledges | Django · React Native |
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **CADIS** 🏆 | Government data & information system for COASCO. Won the Ministry of Agriculture's Award for Excellence (FY 2025/26) | Django · React · PostgreSQL | Private (government) |
+| **[E-Rent](https://e-rent.co.tz)** | Property management SaaS: digital leases, automated rent invoices, maintenance tracking, SMS/email alerts. [X] properties managed | Django REST · React · PostgreSQL · Nginx | 🟢 Live |
+| **[TwentyxSMS](https://sms.20xcloud.com)** | Bulk SMS for events: CSV contact import, personalized messages, real-time delivery tracking. [X] messages sent | Django REST · React · Linux VPS | 🟢 Live |
+| **[20xMail](https://mail.20xcloud.com)** | Email marketing campaigns + webmail in one interface | Django · React · Linux VPS | 🟢 Live |
+| **Pharmacy Management System** | Inventory, sales & expense tracking with analytics for pharmacy owners | Django · React · PostgreSQL | Client project |
+| **Logistics Tracker** | Inventory and delivery scheduling for poultry, concrete & truck operations | React Native · Django REST | Client project |
 
+### 🧩 More Projects
+- **Tools & Skills Sharing Platform**: community tool and skill sharing (React Native · Django REST)
+- **University Super App**: accommodation, food ordering & campus marketplace (React Native · Django REST)
+- **Waste Notification Management**: waste reporting & collection tracking (Django)
+- **Contribution & Pledge App**: manage contributions and pledges (Django · React Native)
 ---
 
 ### 📊 GitHub Stats
