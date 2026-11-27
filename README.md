@@ -1,9 +1,13 @@
-<h1 align="center">Hi there, I'm Simumba 👋</h1>
-<h3 align="center">Full-Stack Web & Mobile Developer · Dar es Salaam, Tanzania 🇹🇿</h3>
+<h1 align="center">Hi there, I'm Emansi Simumba 👋</h1>
+
+<h3 align="center">Full-Stack Engineer · I build, deploy & run real systems for clients · Dar es Salaam, Tanzania 🇹🇿</h3>
+
+<p align="center">🏆 Built CADIS, winner of the Ministry of Agriculture's Award for Excellence (FY 2025/26)</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emansi-simumba-3189a628a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/simumba-23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twentyxtech.co.tz"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:simumbaemansi20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
