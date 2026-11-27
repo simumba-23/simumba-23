@@ -55,12 +55,14 @@ I'm a full-stack engineer who builds, deploys, and runs real systems for clients
 - **Contribution & Pledge App**: manage contributions and pledges (Django · React Native)
   
 
-### 💡 Outside the Code
-
-- 🍓 Experimenting with IoT projects on Raspberry Pi
-- 🤖 Exploring AI-powered applications
-- 📝 Writing blog posts about tech and innovation
 
 ---
 
-<p align="center"><i>✨ Let's build something impactful together!</i></p>
+## 💡 Outside the Code
+- 🍓 Building IoT projects on Raspberry Pi
+- 🤖 Adding LLM features (RAG, agents) to my own products
+
+
+---
+
+<p align="center"><i>✨ Need software built and deployed for real users? Let's talk.</i></p>
